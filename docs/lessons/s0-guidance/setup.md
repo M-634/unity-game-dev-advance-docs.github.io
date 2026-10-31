@@ -183,7 +183,7 @@ Sourcetree を起動できることを確認して、次へ進んでください
 
 初回はパッケージの取得と準備に時間がかかります。授業で使うパッケージは、開くだけでそろいます。
 
-| もの | 入り方 | 用途 |
+| パッケージ | 入り方 | 用途 |
 | --- | --- | --- |
 | Timeline / AI Navigation / Animation Rigging / ProBuilder / Shader Graph / Input System | 開いたときに自動で取得 | 授業で使う Unity 公式パッケージ |
 | **Cinemachine 2.10.6** | プロジェクトに同梱 | カメラ制御 |
