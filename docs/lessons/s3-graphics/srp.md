@@ -1,6 +1,10 @@
+---
+draft: true
+---
+
 # グラフィックス基礎④ Rendering Pipeline：画面ができるまで
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
 
 ## 概要
 
@@ -84,4 +88,4 @@ Frame Debuggerでフレームを構成する描画イベントを順番に見る
 - [Shader](shader.md)・[Lighting](lighting.md)・[PostProcess](postprocess.md)
 - [補足：座標・法線・UV・色](coordinates-color.md)
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)

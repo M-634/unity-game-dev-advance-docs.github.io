@@ -1,6 +1,10 @@
+---
+draft: true
+---
+
 # 補足：座標・法線・UV・色の基礎
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
 
 ## 概要
 
@@ -60,6 +64,6 @@ HDRは1を超える明るさも途中の計算へ保持する仕組みです。�
 !!! note "画像準備中：UVと法線"
     自作の番号付きUVチェック画像をQuadと球に貼り、法線の向きを矢印で示した比較を配置します。位置・UV・法線を同じものとして扱わないことが観察点です。予定画像：`images/uv-normal-comparison.png`。
 
-このページの用語は[Shader](shader.md)、[Skybox](skybox.md)、[Rendering Pipeline](srp.md)へ戻ったときに参照してください。
+このページの用語は[Shader](shader.md)、[Skybox](lighting.md#skybox)、[Rendering Pipeline](srp.md)へ戻ったときに参照してください。
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)

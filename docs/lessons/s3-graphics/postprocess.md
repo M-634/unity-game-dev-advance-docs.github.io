@@ -1,6 +1,10 @@
+---
+draft: true
+---
+
 # グラフィックス基礎③ PostProcess：画像として仕上げる
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
 
 ## 概要
 
@@ -93,4 +97,4 @@ Local Volumeの判定はVolume Triggerとして使うTransformの位置に依存
 - [補足：座標・法線・UV・色](coordinates-color.md)
 - [Rendering Pipeline](srp.md)
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
