@@ -38,7 +38,7 @@
 | | [C#① 状態管理(Stateパターン)](s2-ai-state/state-pattern.md) | |
 | | [C#② Interface(インターフェース)とpolymorphism(ポリモーフィズム)](s2-ai-state/interface-polymorphism.md) | |
 | | [C#③ 集約・合成とクラス図](s2-ai-state/composition-class-diagram.md) | |
-| 3章 | [グラフィックス基礎① Lighting](s3-graphics/lighting.md)（準備中）・[Skybox](s3-graphics/skybox.md)（準備中） | 準備中 |
+| 3章 | [グラフィックス基礎① Lighting](s3-graphics/lighting.md) | [3章の課題](problems/s3/index.md) |
 | | [グラフィックス基礎② Shader](s3-graphics/shader.md)（準備中） | |
 | | [グラフィックス基礎③ PostProcess](s3-graphics/postprocess.md)（準備中） | |
 | | [グラフィックス基礎④ Rendering Pipeline](s3-graphics/srp.md)（準備中） | |

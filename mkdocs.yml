@@ -37,8 +37,7 @@ nav:
             - C#③ 集約・合成とクラス図: s2-ai-state/composition-class-diagram.md
             - 補足資料：経路探索とA*: s2-ai-state/pathfinding.md
           - 3章 グラフィックスとゲームの絵作り:
-            - グラフィックス基礎① Lighting（準備中）: s3-graphics/lighting.md
-            - グラフィックス基礎① Skybox（準備中）: s3-graphics/skybox.md
+            - グラフィックス基礎① Lighting: s3-graphics/lighting.md
             - グラフィックス基礎② Shader(シェーダー)（準備中）: s3-graphics/shader.md
             - グラフィックス基礎③ PostProcess(ポストプロセス)（準備中）: s3-graphics/postprocess.md
             - グラフィックス基礎④ Rendering Pipeline（準備中）: s3-graphics/srp.md
@@ -57,6 +56,7 @@ nav:
       - 課題リスト:
         - 1章課題リスト: problems/s1/index.md
         - 2章課題リスト: problems/s2/index.md
+        - 3章課題リスト: problems/s3/index.md
       - 各章課題ページ:
         - 1章問題集: 
             - １−１ 別のモーションで、振り下ろした瞬間に当てる: problems/s1/s1-1.md
@@ -88,6 +88,10 @@ nav:
             - ２−１２ Mermaid でクラス図を書いてみる: problems/s2/s2-12.md
             - ２−１３ ボスのスクリプトを、クラス図に描き起こす: problems/s2/s2-13.md
             - ２−１４ RPGのパーティを、クラス図にする: problems/s2/s2-14.md
+        - 3章問題集:
+            - ３−１ Bake した街灯で、夜の広場を照らす: problems/s3/s3-1.md
+            - ３−２ 動く光と動かない光を、Realtime と Bake で分ける: problems/s3/s3-2.md
+            - ３−３ 空と霧で、同じ場所を別の時間帯に見せる: problems/s3/s3-3.md
 
 
 # theme
@@ -116,6 +120,11 @@ plugins:
   - search:
       lang: ja
   - offline                 # file:// でも検索が動く
+
+# front matter に draft: true があるページは、タイトル以外を docs/templates/coming-soon.md に差し替えて公開する
+# 本文を確認するときは環境変数 SHOW_DRAFTS=1 を付けて serve / build する
+hooks:
+  - src/hooks/drafts.py
 
 # 外部 CDN を読まない（オフライン用）。どちらも src/overrides/assets/javascripts/ に同梱
 #   iframe-worker：file:// で検索を動かすための shim（offline プラグインが既定で unpkg から読むのを差し替え）
