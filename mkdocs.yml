@@ -38,6 +38,7 @@ nav:
             - 補足資料：経路探索とA*: s2-ai-state/pathfinding.md
           - 3章 グラフィックスとゲームの絵作り:
             - グラフィックス基礎① Lighting: s3-graphics/lighting.md
+            - 補足資料：光の陰影とベクトル（Phong の反射モデル）: s3-graphics/phong.md
             - グラフィックス基礎② Shader(シェーダー)（準備中）: s3-graphics/shader.md
             - グラフィックス基礎③ PostProcess(ポストプロセス)（準備中）: s3-graphics/postprocess.md
             - グラフィックス基礎④ Rendering Pipeline（準備中）: s3-graphics/srp.md

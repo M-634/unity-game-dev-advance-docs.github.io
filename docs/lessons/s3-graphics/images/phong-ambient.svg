@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="sans-serif">
+  <defs>
+    <radialGradient id="ball" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#b9bdc6"/>
+      <stop offset="1" stop-color="#8a8f99"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3ff"/>
+      <stop offset="0.75" stop-color="#eef5ff"/>
+      <stop offset="0.75" stop-color="#e3dccf"/>
+      <stop offset="1" stop-color="#d4cab8"/>
+    </linearGradient>
+    <marker id="aA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="640" height="420" rx="12" fill="url(#sky)"/>
+  <text x="20" y="34" font-size="18" font-weight="bold" fill="#222">環境光：向きは比べない</text>
+  <text x="20" y="60" font-size="14" fill="#333">空</text>
+  <text x="20" y="400" font-size="14" fill="#333">地面</text>
+
+  <circle cx="320" cy="215" r="110" fill="url(#ball)" stroke="#555" stroke-width="1.5"/>
+
+  <g stroke="#64748b" stroke-width="2.5" marker-end="url(#aA)">
+    <line x1="320" y1="50" x2="320" y2="95"/>
+    <line x1="190" y1="85" x2="227" y2="122"/>
+    <line x1="450" y1="85" x2="413" y2="122"/>
+    <line x1="140" y1="215" x2="200" y2="215"/>
+    <line x1="500" y1="215" x2="440" y2="215"/>
+    <line x1="190" y1="345" x2="227" y2="308"/>
+    <line x1="450" y1="345" x2="413" y2="308"/>
+    <line x1="320" y1="385" x2="320" y2="335"/>
+  </g>
+
+  <text x="470" y="60" font-size="14" fill="#333">まわりの空や地面から、</text>
+  <text x="470" y="80" font-size="14" fill="#333">同じ明るさで足される</text>
+</svg>

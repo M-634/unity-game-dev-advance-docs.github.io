@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="sans-serif">
+  <defs>
+    <radialGradient id="ball" cx="0.58" cy="0.14" r="0.9">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#c9ccd3"/>
+      <stop offset="1" stop-color="#4a4e57"/>
+    </radialGradient>
+    <marker id="aN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f9d55"/></marker>
+    <marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e07b00"/></marker>
+  </defs>
+  <rect width="640" height="420" rx="12" fill="#ffffff"/>
+  <text x="20" y="34" font-size="18" font-weight="bold" fill="#222">拡散反射光：N と L</text>
+
+  <g transform="translate(318,36)">
+    <circle r="16" fill="#ffd34d" stroke="#e0a800" stroke-width="2"/>
+    <g stroke="#e0a800" stroke-width="2">
+      <line y1="-24" y2="-30"/><line y1="24" y2="30"/><line x1="-24" x2="-30"/><line x1="24" x2="30"/>
+      <line x1="17" y1="17" x2="21" y2="21"/><line x1="-17" y1="-17" x2="-21" y2="-21"/>
+      <line x1="17" y1="-17" x2="21" y2="-21"/><line x1="-17" y1="17" x2="-21" y2="21"/>
+    </g>
+  </g>
+  <text x="362" y="42" font-size="15" fill="#333">Directional Light</text>
+
+  <circle cx="300" cy="290" r="130" fill="url(#ball)" stroke="#555" stroke-width="1.5"/>
+
+  <line x1="346" y1="87" x2="324" y2="56" stroke="#e07b00" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="384" y1="190" x2="346" y2="87" stroke="#e07b00" stroke-width="4" marker-end="url(#aL)"/>
+  <line x1="384" y1="190" x2="455" y2="106" stroke="#1f9d55" stroke-width="4" marker-end="url(#aN)"/>
+  <circle cx="384" cy="190" r="5" fill="#111"/>
+
+  <text x="459" y="100" font-size="20" font-weight="bold" fill="#1f9d55">N</text>
+  <text x="326" y="110" font-size="20" font-weight="bold" fill="#e07b00">L</text>
+
+  <g font-size="14" fill="#333">
+    <rect x="474" y="340" width="150" height="58" rx="8" fill="#f4f5f7" stroke="#d0d3d9"/>
+    <line x1="486" y1="360" x2="510" y2="360" stroke="#1f9d55" stroke-width="4"/><text x="518" y="365">N 面の向き</text>
+    <line x1="486" y1="383" x2="510" y2="383" stroke="#e07b00" stroke-width="4"/><text x="518" y="388">L 光の方へ</text>
+  </g>
+</svg>

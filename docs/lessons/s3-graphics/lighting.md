@@ -79,6 +79,8 @@ flowchart LR
 
 比較ではカメラと露出を固定し、ライト・Material・影の設定のうち1つだけ変えます。[Light Modes](https://docs.unity3d.com/6000.3/Documentation/Manual/LightModes.html)も参照してください。
 
+> 明るい面・暗い面・ハイライトが、光と面と目の「向き」からどう決まるかは、[補足資料：光の陰影とベクトル（Phong の反射モデル）](phong.md)で図を使って説明しています。
+
 ## Light の種類
 
 ---
