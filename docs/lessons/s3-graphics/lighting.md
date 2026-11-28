@@ -120,8 +120,11 @@ Hierarchy で右クリック → **Light** から作成できます。
 Directional Light は、シーン上の**すべての GameObject に、同じ向きから光を当てます。** 太陽光のようなものです。
 **位置は関係なく、回転（光の向き）だけが結果に影響します。** Rotation を変えて、球の明るい面と影の向きが変わることを確かめてください。
 
-!!! note "画像準備中：Directional Light"
-    `SampleSpheres` で Directional Light の Rotation だけを変えた2枚（明るい面と影の向きが変わる）を並べて載せます。予定画像：`images/directional-light-rotation.png`。
+![Directional Light の Rotation Y が -287.466 のとき](images/directional-light-rotation-y-287.png)
+
+![Directional Light の Rotation Y が 0 のとき](images/directional-light-rotation-y0.png)
+
+Rotation の Y だけを変えた2枚です。球の明るい面と、地面に落ちる影の向きが変わります。
 
 ライトには **Mode** の設定があります。
 
@@ -192,8 +195,9 @@ Shadows Only は、見た目は別の簡単なモデルで出し、影だけ本�
 Point Light は、1点から全方向に光を広げます。現実でいうと、**電球や街灯**です。
 **Range**（光が届く距離）と **Intensity**（明るさ）を変えて、照らされる範囲がどう変わるか見てください。
 
-!!! note "画像準備中：Point Light"
-    Point Light の Inspector（Range・Intensity の位置）と、Range を小さくしたとき・大きくしたときの地面の比較を載せます。予定画像：`images/point-light-range.png`。
+![Point Light の Inspector](images/point-light-inspector.webp)
+
+![Point Light に照らされた地面](images/point-light-result.png)
 
 ## Spot Light
 
@@ -202,10 +206,11 @@ Point Light は、1点から全方向に光を広げます。現実でいうと�
 **`SpotLight` をアクティブにしてください。**
 
 特定の対象に光を当てたいときに使います。**懐中電灯や、ライブ会場のスポットライト**です。
-**Spot Angle**（円錐の広がり）を変えると、照らす範囲の形が変わります。
+**Inner / Outer Spot Angle**（円錐の広がり）を変えると、照らす範囲の形が変わります。
 
-!!! note "画像準備中：Spot Light"
-    Spot Light の Inspector（Spot Angle の位置）と、Spot Angle を狭くしたとき・広くしたときの比較を載せます。予定画像：`images/spot-light-angle.png`。
+![Spot Light の Inspector](images/spot-light-inspector.webp)
+
+![Spot Light に照らされた球](images/spot-light-result.webp)
 
 ## Area Light
 
@@ -219,8 +224,13 @@ Point Light よりも柔らかく、広がりのある光を表現できます�
 > ⚠️ **URP の Area Light は Bake 専用です。** Bake するまでは、置いても何も光りません。
 > Area Light を置いたら、次の節の手順で Bake して確かめてください。
 
-!!! note "画像準備中：Area Light"
-    `AreaLight` を Bake する前（何も光らない）と Bake した後（赤と青の光が球に回り込む）の比較を載せます。予定画像：`images/area-light-before-after-bake.png`。
+![Area Light の Inspector](images/area-light-inspector.webp)
+
+![Area Light を Bake する前](images/area-light-before-bake.png)
+
+![Area Light を Bake した後](images/area-light-after-bake.png)
+
+Bake する前は、Area Light を置いても地面と球は暗いままです。Bake した後は、地面と球に光が当たります。
 
 ---
 
@@ -360,6 +370,8 @@ Skybox は、何も物がない方向に描かれる背景です。十分に遠�
 Skybox は **Window → Rendering → Lighting** の **Environment** タブにある **Skybox Material** で設定します。
 ここに入れた Skybox は、背景だけでなく照明の入力にも使われます。
 
+![Lighting ウィンドウの Environment タブ](images/lighting-environment-tab.webp)
+
 ```mermaid
 flowchart TD
     S["Skybox Material"] --> B["背景として描く"]
@@ -374,8 +386,14 @@ flowchart TD
 Skybox Material を `SkyboxSunset` に差し替えると、背景の空が変わります。同時に、`SphereLit` の暗い側の色（環境光）も変わります。
 一方、直接光と影は Directional Light が決めているので、Skybox を変えただけでは変わりません。
 
+![Default-Skybox のとき](images/skybox-default.png)
+
+![SkyboxSunset に差し替えた直後](images/skybox-sunset-before-generate.png)
+
 鏡面の球 `SphereMirror` に映る景色（環境反射）は、差し替えただけでは昼の空のままです。
 環境反射は Bake されたデータとして保存されているので、Lighting ウィンドウの **Generate Lighting** で作り直したときに夕焼けの空へ変わります。
+
+![SkyboxSunset で Generate Lighting を押した後](images/skybox-sunset-after-generate.png)
 
 > ⚠️ Generate Lighting は、そのときアクティブな物とライトでシーン全体の Bake をやり直します。`PointLight` グループで Bake したライトマップも作り直されるので、実演の後は Default-Skybox に戻して、[ライティングを Bake する](#bake) の状態で Bake し直してください。
 
@@ -401,9 +419,6 @@ Sun Source が空のときは、シーンで一番明るい Directional Light �
 > ⚠️ Skybox の設定は**シーン全体の設定**です。GameObject ではないので、グループを非アクティブにしても元に戻りません。
 > 確認が終わったら、Skybox Material を **Default-Skybox** に戻してください。
 
-!!! note "画像準備中：Skybox"
-    Lighting ウィンドウの Environment タブ（Skybox Material・Sun Source・Environment Lighting・Environment Reflections の位置）と、`Default-Skybox` と `SkyboxSunset` で同じ構図を撮った比較、`SkyboxSunset` で Generate Lighting を押す前と後の `SphereMirror` の映り込みの比較の3枚を載せます。予定画像：`images/lighting-environment-tab.png`、`images/skybox-sunset-comparison.png`、`images/skybox-reflection-generate.png`。
-
 ---
 
 ## Fog { #fog }
@@ -418,6 +433,12 @@ Fog（霧）は、**カメラから遠い物ほど、色を霧の色に近づけ
 Fog も Skybox と同じく、Lighting ウィンドウの **Environment** タブ → **Other Settings** の **Fog** で設定します。
 このシーンでは Mode を **Linear**、Start を 5、End を 60 にしてあります。チェックを入れてから、手前の `Pillar_10m` と奥の `Pillar_50m` の見え方を比べてください。
 
+![Fog の設定](images/fog-settings.webp)
+
+![Fog なしの柱](images/fog-none-result.png)
+
+![Linear の Fog を掛けた柱](images/fog-linear-result.png)
+
 | 設定 | 内容 |
 | --- | --- |
 | **Color** | 霧の色。遠くの物はこの色に近づく |
@@ -431,6 +452,10 @@ Fog も Skybox と同じく、Lighting ウィンドウの **Environment** タブ
 | **Exponential** | 近くから少しずつかかり、遠くへ行くほどなだらかに濃くなる |
 | **Exponential Squared** | 近くはほとんどかからず、ある距離から急に濃くなる |
 
+![Fog の Mode の選択](images/fog-mode-dropdown.png)
+
+![Exponential Squared の Fog を掛けた柱](images/fog-exp2-result.png)
+
 Fog は、画面の点ごとにカメラからの距離を使って混ぜる割合を決めるだけなので、ライトを増やすことに比べると軽い処理です。
 遠くの景色を霧で隠して、細かく作り込まなくて済むようにする使い方もあります。
 
@@ -438,9 +463,6 @@ Fog は、画面の点ごとにカメラからの距離を使って混ぜる割�
 > Fog の Color を空の地平線あたりの色に寄せるか、Camera の **Background Type** を **Solid Color** にして霧と同じ色にします。
 
 > ⚠️ Fog も**シーン全体の設定**です。確認が終わったら、Fog のチェックを外してください。
-
-!!! note "画像準備中：Fog"
-    Other Settings の Fog の設定項目と、Fog なし・Linear・Exponential Squared で同じ構図を撮った比較を載せます。予定画像：`images/fog-settings.png`、`images/fog-mode-comparison.png`。
 
 Skybox と Fog を組み合わせた場面づくりは、[３−３ 空と霧で、同じ場所を別の時間帯に見せる](../problems/s3/s3-3.md)で扱います。
 
