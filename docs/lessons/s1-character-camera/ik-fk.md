@@ -109,7 +109,7 @@ Unityの[Two Bone IK Constraint](https://docs.unity3d.com/Packages/com.unity.ani
 
 | Weight | 結果 |
 | --- | --- |
-| **0** | IK は効かない。**アニメーション（FK）の姿勢のまま** |
+| **0** | IK は反映されない。**アニメーション（FK）の姿勢のまま** |
 | **0.5** | 元の姿勢とIKによる補正を混ぜる。手が直線上の中点になるとは限らない |
 | **1** | IKの補正を最大限反映する。到達範囲・各設定によっては目標へ届かない |
 
@@ -185,7 +185,7 @@ namespace Section1.AnimationRigging
         [SerializeField]
         private Transform _rightHandTarget;
 
-        [Tooltip("IK の効き具合。0 でアニメーションのまま、1 でターゲットに合わせる")]
+        [Tooltip("IK を反映する割合。0 でアニメーションのまま、1 でターゲットに合わせる")]
         [SerializeField, Range(0f, 1f)]
         private float _weight;
 
@@ -216,7 +216,7 @@ namespace Section1.AnimationRigging
 | 主なメソッド | 内容 |
 | --- | --- |
 | `SetIKPosition` / `SetIKRotation` | 手足（`AvatarIKGoal`）を置く位置・向き |
-| `SetIKPositionWeight` / `SetIKRotationWeight` | その効き具合（0〜1） |
+| `SetIKPositionWeight` / `SetIKRotationWeight` | 反映する割合（0〜1） |
 | `SetIKHintPosition` | 肘・膝（`AvatarIKHint`）を**どちらに向けて曲げるか**のヒント |
 | `SetLookAtPosition` / `SetLookAtWeight` | 頭（と上半身）をどこへ向けるか |
 
@@ -231,7 +231,7 @@ Animation Rigging では、IK を**コンポーネントの組み合わせ**で�
 - **Rig Builder**
 Animator と同じ GameObject に付ける。登録された Rig をまとめて実行する係
 - **Rig**
-子の GameObject に付ける。**中の IK をまとめて Weight で効かせる**
+子の GameObject に付ける。**中の IK を、Weight の割合でまとめて反映する**
 - **Two Bone IK Constraint**
 **2本の骨（上腕と前腕、太ももとすね）**を IK で曲げる。腕や脚に使う
 
@@ -259,11 +259,11 @@ DemoPlayer
 
 | 設定項目 | 内容 |
 | --- | --- |
-| **Weight** | この IK の効き具合 |
+| **Weight** | この IK を反映する割合 |
 | **Root / Mid / Tip** | 根元（上腕）・中間（前腕）・先端（手）のボーン |
 | **Target** | 先端を置きたい位置と向き |
 | **Hint** | 中間の関節（肘）を曲げる方向 |
-| **Target Position Weight / Rotation Weight** | 位置と向き、それぞれの効き具合 |
+| **Target Position Weight / Rotation Weight** | 位置と向き、それぞれを反映する割合 |
 
 > **Animation Rigging → Bone Renderer Setup** を押すと、Scene ビューでボーンが線で表示されます。骨がどこにあるか見えないときに使ってください。
 
@@ -375,7 +375,7 @@ flowchart LR
 
 ---
 
-## 🧯 よくある詰まり
+## 🧯 うまくいかないとき
 
 ---
 
@@ -383,8 +383,8 @@ flowchart LR
 | --- | --- |
 | `OnAnimatorIK` に書いたのに**何も起きない** | Layer の **IK Pass** がオフ／スクリプトが Animator と別の GameObject に付いている／モデルが Generic |
 | **肘が逆に曲がる**・体の内側に入る | Hint（`SetIKHintPosition` / Two Bone IK の Hint）を、**肘の外側・少し後ろ**に置く |
-| Animation Rigging の IK が**まったく効かない** | Rig Builder の **Rig Layers** に Rig が登録されていない（Rig Setup を使わずに作った場合）／Rig の Weight が 0 のまま |
-| 2つの IK のうち、**片方しか効かない** | 同じ Rig の Weight を2つのスクリプトが書いている。**Rig を分ける**（DemoPlayer の `Rig_Hands` と `Rig_Reach`） |
+| Animation Rigging の IK が**まったく反映されない** | Rig Builder の **Rig Layers** に Rig が登録されていない（Rig Setup を使わずに作った場合）／Rig の Weight が 0 のまま |
+| 2つの IK のうち、**片方しか反映されない** | 同じ Rig の Weight を2つのスクリプトが書いている。**Rig を分ける**（DemoPlayer の `Rig_Hands` と `Rig_Reach`） |
 | 手が**目標まで届かず、腕が伸びきる** | 目標がキャラクターから遠すぎる。**IK は腕の長さ以上には伸ばせない**。立ち位置を目標に近づける |
 | 手が目標に**ワープする** | Weight を一瞬で 0 → 1 にしている。時間をかけて変える |
 

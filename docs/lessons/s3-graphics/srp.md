@@ -1,6 +1,10 @@
+---
+draft: true
+---
+
 # グラフィックス基礎④ Rendering Pipeline：画面ができるまで
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
 
 ## 概要
 
@@ -35,7 +39,7 @@ flowchart TD
 
 **カリング**は描かなくてよい候補を減らす処理です。**深度バッファ**は手前と奥の関係を扱います。透明な面は前後の色を混ぜるため、順序や深度の書き込み方が結果へ影響します。透明にしただけで常に正しく重なるわけではありません。
 
-1つの物体も、影用・通常描画用など複数回描くことがあります。Draw Callの数だけで負荷は決まらず、画素数、Shaderの計算、画像の読み書きも効きます。
+1つの物体も、影用・通常描画用など複数回描くことがあります。Draw Callの数だけで負荷は決まらず、画素数、Shaderの計算、画像の読み書きも負荷に影響します。
 
 ## Render Pipeline の役割
 
@@ -84,4 +88,4 @@ Frame Debuggerでフレームを構成する描画イベントを順番に見る
 - [Shader](shader.md)・[Lighting](lighting.md)・[PostProcess](postprocess.md)
 - [補足：座標・法線・UV・色](coordinates-color.md)
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)

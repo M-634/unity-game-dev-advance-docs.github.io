@@ -11,7 +11,7 @@
 
 - 入力の設定がどこにあるのか分かる
 - 新しい操作（キー）を自分で追加できる
-- 入力が効かないときに、どこを見ればいいか分かる
+- 入力に反応しないときに、どこを見ればいいか分かる
 
 ---
 
@@ -199,7 +199,7 @@ flowchart LR
 **Input System に触るクラスが1つだけなら、仕様変更のときに直す場所も1つで済みます。**
 
 これは入力に限った話ではありません。
-**外部のライブラリは、自分のコードで包んでから使う。** 後々ずっと効いてきます。
+**外部のライブラリは、自分のコードで包んでから使う。** 後になって、この違いが大きく出てきます。
 
 ---
 
@@ -248,13 +248,13 @@ private void OnCrouch(InputAction.CallbackContext context) => Crouched?.Invoke()
 
 | 症状 | 原因と対処 |
 | --- | --- |
-| **入力がまったく効かない** | InputReader の **Input Actions が未設定**。Inspector を確認する |
-| **追加したキーが効かない** | `.inputactions` の **Save Asset を押していない** |
+| **入力にまったく反応しない** | InputReader の **Input Actions が未設定**。Inspector を確認する |
+| **追加したキーに反応しない** | `.inputactions` の **Save Asset を押していない** |
 | **`FindAction` で例外が出る** | Action 名のつづり違い。大文字小文字も区別される |
 | **UI のボタンが押せない** | EventSystem が `InputSystemUIInputModule` になっていない。Inspector の「Replace with InputSystemUIInputModule」を押す |
 | **メニュー中にキャラが動く** | Action Map を切り替えていない。`SetInputEnabled(false)` などで止める |
 | **オブジェクト破棄後に例外** | イベントの `-=` 忘れ |
-| **Starter Assets 導入後に入力が効かない** | インポート時の再起動ダイアログで再起動していない |
+| **Starter Assets 導入後に入力に反応しない** | インポート時の再起動ダイアログで再起動していない |
 
 ---
 

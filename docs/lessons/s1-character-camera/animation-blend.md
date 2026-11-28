@@ -239,7 +239,7 @@ animator.SetFloat(SpeedHash, speed, 0.15f, Time.deltaTime);
 **下半身は走りのまま、上半身だけ攻撃**させるのが Layer と Avatar Mask です。
 
 - **Avatar Mask**
-**体のどの部位に効かせるか**を決めるアセット。人の形の図をクリックして、部位ごとにオン・オフします
+**体のどの部位に反映するか**を決めるアセット。人の形の図をクリックして、部位ごとにオン・オフします
 - **Layer**
 Animator Controller の中の**もう1枚の State Machine**。上の Layer ほど後から重ねられます
 
@@ -267,8 +267,8 @@ flowchart TB
 
 | Layer の設定項目 | 内容 |
 | --- | --- |
-| **Weight** | この Layer をどれだけ効かせるか（0〜1） |
-| **Mask** | 効かせる部位（Avatar Mask） |
+| **Weight** | この Layer をどれだけ反映するか（0〜1） |
+| **Mask** | 反映する部位（Avatar Mask） |
 | **Blending** | **Override**：下の Layer を上書きする／**Additive**：下の Layer に足し込む |
 | **Sync** | 別の Layer と同じ State 構成を使い回す |
 | **IK Pass** | この Layer で `OnAnimatorIK` を呼ぶか（[IKとFK、AnimationRigging](ik-fk.md)） |
@@ -278,7 +278,7 @@ flowchart TB
 
 ---
 
-## 🧯 よくある詰まり
+## 🧯 うまくいかないとき
 
 ---
 
@@ -290,7 +290,7 @@ flowchart TB
 | 上半身の Layer の攻撃が**まったく見えない** | Layer の **Weight** が 0 のまま（追加直後は 0） |
 | 上半身だけのはずが、**全身で攻撃して足が止まる** | Layer の **Mask** が空のまま。`UpperBody` の Avatar Mask を入れる |
 
-> **詰まったら、まず Animator ウィンドウをプレイ中に開いてください。**
+> **うまくいかないときは、まず Animator ウィンドウをプレイ中に開いてください。**
 > どの State にいるか、パラメータが今いくつかが、すべてリアルタイムで見えます。推測する前に、まず見る。
 
 ---

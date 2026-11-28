@@ -1,6 +1,10 @@
+---
+draft: true
+---
+
 # グラフィックス基礎③ PostProcess：画像として仕上げる
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
 
 ## 概要
 
@@ -73,7 +77,7 @@ Local Volumeの判定はVolume Triggerとして使うTransformの位置に依存
 2. VolumeのWeightを0と1で切り替え、無加工の画面と比較する。
 3. Bloomだけを有効にし、ThresholdとIntensityを順に変える。
 4. Vignetteを追加し、暗くなった場所で敵やUIが見えなくならないか確認する。
-5. 最後に同じ構図の画像を並べ、どの変更が目的に効いたか説明する。
+5. 最後に同じ構図の画像を並べ、どの変更が目的の達成につながったか説明する。
 
 !!! note "画像準備中：効果の比較"
     同一フレーム・同一露出で、効果なし／Bloomのみ／Vignetteのみ／併用を撮影します。Profileの値も添えます。予定画像：`images/postprocess-four-views.png`。
@@ -93,4 +97,4 @@ Local Volumeの判定はVolume Triggerとして使うTransformの位置に依存
 - [補足：座標・法線・UV・色](coordinates-color.md)
 - [Rendering Pipeline](srp.md)
 
-[シラバス](../index.md) ｜ 章の課題：3章の課題（準備中）
+[シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)

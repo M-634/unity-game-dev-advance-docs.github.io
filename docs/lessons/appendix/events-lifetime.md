@@ -1,3 +1,7 @@
+---
+draft: true
+---
+
 # 付録：delegate・event・購読の寿命
 
 [シラバス](../index.md) ｜ 主教材：[ObserverとR3](../s4-csharp/r3.md)
