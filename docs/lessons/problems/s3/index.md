@@ -1,6 +1,6 @@
 # 3章の課題
 
-[課題について](../index.md) ｜ 関連資料：[グラフィックス基礎① Lighting](../../s3-graphics/lighting.md)
+[課題について](../index.md) ｜ 関連資料：[グラフィックス基礎① Lighting](../../s3-graphics/lighting.md)・[グラフィックス基礎② Shader①](../../s3-graphics/shader.md)
 
 ---
 
@@ -11,3 +11,7 @@
 | ３−１ | ★★☆☆☆ | [Bake した街灯で、夜の広場を照らす](s3-1.md) | [Lighting](../../s3-graphics/lighting.md#bake) |
 | ３−２ | ★★★☆☆ | [動く光と動かない光を、Realtime と Bake で分ける](s3-2.md) | [Lighting](../../s3-graphics/lighting.md#directional-light) |
 | ３−３ | ★★★☆☆ | [空と霧で、同じ場所を別の時間帯に見せる](s3-3.md) | [Skybox](../../s3-graphics/lighting.md#skybox)・[Fog](../../s3-graphics/lighting.md#fog) |
+| ３−４ | ★★☆☆☆ | [頂点に色をつけて、球を上下で塗り分けよう](s3-4.md) | [描画の流れ](../../s3-graphics/shader.md#stage) |
+| ３−５ | ★★★☆☆ | [法線を光の方へ向けて、影をうすくしよう](s3-5.md) | [頂点シェーダー](../../s3-graphics/shader.md#vertex-sample)・[光の陰影とベクトル](../../s3-graphics/phong.md#diffuse) |
+| ３−６ | ★☆☆☆☆ | [好きなテクスチャを貼れる Shader を作ろう](s3-6.md) | [フラグメントシェーダー](../../s3-graphics/shader.md#fragment) |
+| ３−７ | ★★★☆☆ | [チェッカーのマスを番号で指定して、拡大しよう](s3-7.md) | [UV 座標](../../s3-graphics/shader.md#uv) |

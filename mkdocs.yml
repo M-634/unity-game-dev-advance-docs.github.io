@@ -39,9 +39,10 @@ nav:
           - 3章 グラフィックスとゲームの絵作り:
             - グラフィックス基礎① Lighting: s3-graphics/lighting.md
             - 補足資料：光の陰影とベクトル（Phong の反射モデル）: s3-graphics/phong.md
-            - グラフィックス基礎② Shader(シェーダー)（準備中）: s3-graphics/shader.md
-            - グラフィックス基礎③ PostProcess(ポストプロセス)（準備中）: s3-graphics/postprocess.md
-            - グラフィックス基礎④ Rendering Pipeline（準備中）: s3-graphics/srp.md
+            - グラフィックス基礎② Shader①: s3-graphics/shader.md
+            - グラフィックス基礎③ Shader② PBR とセルルック（準備中）: s3-graphics/pbr-toon.md
+            - グラフィックス基礎④ PostProcess（準備中）: s3-graphics/postprocess.md
+            - グラフィックス基礎⑤ SRP（準備中）: s3-graphics/srp.md
             - 補足資料：座標・法線・UV・色（準備中）: s3-graphics/coordinates-color.md
           - 4章 C#の応用:
             - C#④ ObserverパターンとR3（準備中）: s4-csharp/r3.md
@@ -93,6 +94,10 @@ nav:
             - ３−１ Bake した街灯で、夜の広場を照らす: problems/s3/s3-1.md
             - ３−２ 動く光と動かない光を、Realtime と Bake で分ける: problems/s3/s3-2.md
             - ３−３ 空と霧で、同じ場所を別の時間帯に見せる: problems/s3/s3-3.md
+            - ３−４ 頂点に色をつけて、球を上下で塗り分けよう: problems/s3/s3-4.md
+            - ３−５ 法線を光の方へ向けて、影をうすくしよう: problems/s3/s3-5.md
+            - ３−６ 好きなテクスチャを貼れる Shader を作ろう: problems/s3/s3-6.md
+            - ３−７ チェッカーのマスを番号で指定して、拡大しよう: problems/s3/s3-7.md
 
 
 # theme

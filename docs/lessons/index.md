@@ -39,9 +39,10 @@
 | | [C#② Interface(インターフェース)とpolymorphism(ポリモーフィズム)](s2-ai-state/interface-polymorphism.md) | |
 | | [C#③ 集約・合成とクラス図](s2-ai-state/composition-class-diagram.md) | |
 | 3章 | [グラフィックス基礎① Lighting](s3-graphics/lighting.md) | [3章の課題](problems/s3/index.md) |
-| | [グラフィックス基礎② Shader](s3-graphics/shader.md)（準備中） | |
-| | [グラフィックス基礎③ PostProcess](s3-graphics/postprocess.md)（準備中） | |
-| | [グラフィックス基礎④ Rendering Pipeline](s3-graphics/srp.md)（準備中） | |
+| | [グラフィックス基礎② Shader①](s3-graphics/shader.md) | |
+| | [グラフィックス基礎③ Shader②：PBR とセルルック](s3-graphics/pbr-toon.md)（準備中） | |
+| | [グラフィックス基礎④ PostProcess](s3-graphics/postprocess.md)（準備中） | |
+| | [グラフィックス基礎⑤ SRP](s3-graphics/srp.md)（準備中） | |
 | 4章 | [C#④ ObserverパターンとR3（Reactive Extensions)](s4-csharp/r3.md)（準備中） | 準備中 |
 | | [C#⑤ 設計への誘い　MVPパターン](s4-csharp/mvp.md)（準備中） | |
 | 5章 | [総合演習](s5-final/final-project.md)（準備中） | 準備中 |
