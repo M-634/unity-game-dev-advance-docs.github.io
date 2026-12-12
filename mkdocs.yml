@@ -98,6 +98,10 @@ nav:
             - ３−５ 法線を光の方へ向けて、影をうすくしよう: problems/s3/s3-5.md
             - ３−６ 好きなテクスチャを貼れる Shader を作ろう: problems/s3/s3-6.md
             - ３−７ チェッカーのマスを番号で指定して、拡大しよう: problems/s3/s3-7.md
+            - ３−８ Lit マテリアルで「鉄」「金」「プラスチック」「ゴム」を作り分けよう: problems/s3/s3-8.md
+            - ３−９ セルルックの色と Threshold を変えて、昼と夕方を作ろう: problems/s3/s3-9.md
+            - ３−１０ 影を2段階にして、3色で塗り分けよう: problems/s3/s3-10.md
+            - ３−１１ 影の境目を少しぼかそう: problems/s3/s3-11.md
 
 
 # theme

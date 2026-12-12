@@ -1,6 +1,6 @@
 # 3章の課題
 
-[課題について](../index.md) ｜ 関連資料：[グラフィックス基礎① Lighting](../../s3-graphics/lighting.md)・[グラフィックス基礎② Shader①](../../s3-graphics/shader.md)
+[課題について](../index.md) ｜ 関連資料：[グラフィックス基礎① Lighting](../../s3-graphics/lighting.md)・[グラフィックス基礎② Shader①](../../s3-graphics/shader.md)・[グラフィックス基礎③ Shader②](../../s3-graphics/pbr-toon.md)
 
 ---
 
@@ -15,3 +15,7 @@
 | ３−５ | ★★★☆☆ | [法線を光の方へ向けて、影をうすくしよう](s3-5.md) | [頂点シェーダー](../../s3-graphics/shader.md#vertex-sample)・[光の陰影とベクトル](../../s3-graphics/phong.md#diffuse) |
 | ３−６ | ★☆☆☆☆ | [好きなテクスチャを貼れる Shader を作ろう](s3-6.md) | [フラグメントシェーダー](../../s3-graphics/shader.md#fragment) |
 | ３−７ | ★★★☆☆ | [チェッカーのマスを番号で指定して、拡大しよう](s3-7.md) | [UV 座標](../../s3-graphics/shader.md#uv) |
+| ３−８ | ★☆☆☆☆ | [Lit マテリアルで「鉄」「金」「プラスチック」「ゴム」を作り分けよう](s3-8.md) | [Base Color・Metallic・Smoothness](../../s3-graphics/pbr-toon.md#pbr-params) |
+| ３−９ | ★★☆☆☆ | [セルルックの色と Threshold を変えて、昼と夕方を作ろう](s3-9.md) | [セルルック](../../s3-graphics/pbr-toon.md#toon) |
+| ３−１０ | ★★★☆☆ | [影を2段階にして、3色で塗り分けよう](s3-10.md) | [セルルック](../../s3-graphics/pbr-toon.md#toon) |
+| ３−１１ | ★★★☆☆ | [影の境目を少しぼかそう](s3-11.md) | [セルルック](../../s3-graphics/pbr-toon.md#toon) |
