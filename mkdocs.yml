@@ -40,7 +40,7 @@ nav:
             - グラフィックス基礎① Lighting: s3-graphics/lighting.md
             - 補足資料：光の陰影とベクトル（Phong の反射モデル）: s3-graphics/phong.md
             - グラフィックス基礎② Shader①: s3-graphics/shader.md
-            - グラフィックス基礎③ Shader② PBR とセルルック（準備中）: s3-graphics/pbr-toon.md
+            - グラフィックス基礎③ Shader② PBR とセルルック:s3-graphics/pbr-toon.md
             - グラフィックス基礎④ PostProcess（準備中）: s3-graphics/postprocess.md
             - グラフィックス基礎⑤ SRP（準備中）: s3-graphics/srp.md
             - 補足資料：座標・法線・UV・色（準備中）: s3-graphics/coordinates-color.md

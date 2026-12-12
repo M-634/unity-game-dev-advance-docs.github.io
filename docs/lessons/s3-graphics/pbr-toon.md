@@ -1,7 +1,3 @@
----
-draft: true
----
-
 # グラフィックス基礎③ Shader②：PBR とセルルック
 
 [シラバス](../index.md) ｜ 章の課題：[3章の課題](../problems/s3/index.md)
