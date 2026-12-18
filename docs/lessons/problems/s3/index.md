@@ -1,6 +1,6 @@
 # 3章の課題
 
-[課題について](../index.md) ｜ 関連資料：[グラフィックス基礎① Lighting](../../s3-graphics/lighting.md)・[グラフィックス基礎② Shader①](../../s3-graphics/shader.md)・[グラフィックス基礎③ Shader②](../../s3-graphics/pbr-toon.md)
+[課題について](../index.md) ｜ 関連資料：[グラフィックス基礎① Lighting](../../s3-graphics/lighting.md)・[グラフィックス基礎② Shader①](../../s3-graphics/shader.md)・[グラフィックス基礎③ Shader②](../../s3-graphics/pbr-toon.md)・[グラフィックス基礎④ PostProcess](../../s3-graphics/postprocess.md)
 
 ---
 
@@ -19,3 +19,7 @@
 | ３−９ | ★★☆☆☆ | [セルルックの色と Threshold を変えて、昼と夕方を作ろう](s3-9.md) | [セルルック](../../s3-graphics/pbr-toon.md#toon) |
 | ３−１０ | ★★★☆☆ | [影を2段階にして、3色で塗り分けよう](s3-10.md) | [セルルック](../../s3-graphics/pbr-toon.md#toon) |
 | ３−１１ | ★★★☆☆ | [影の境目を少しぼかそう](s3-11.md) | [セルルック](../../s3-graphics/pbr-toon.md#toon) |
+| ３−１２ | ★★☆☆☆ | [Profile を差し替えて、同じ通りを「夕方」と「回想シーン」に見せよう](s3-12.md) | [Color Adjustments](../../s3-graphics/postprocess.md#color-adjustments)・[Vignette](../../s3-graphics/postprocess.md#vignette) |
+| ３−１３ | ★★★☆☆ | [ダメージを受けたら、画面のふちを赤くしよう](s3-13.md) | [Weight](../../s3-graphics/postprocess.md#global-local)・[Vignette](../../s3-graphics/postprocess.md#vignette) |
+| ３−１４ | ★★★☆☆ | [Local Volume で「水の中」エリアを作ろう](s3-14.md) | [Global と Local](../../s3-graphics/postprocess.md#global-local) |
+| ３−１５ | ★★★★☆ | [Fullscreen Shader Graph で、画面をセピアにしよう](s3-15.md) | [自作エフェクトの仕組み](../../s3-graphics/postprocess.md#custom)・[演習](../../s3-graphics/postprocess.md#exercise) |

@@ -102,6 +102,10 @@ nav:
             - ３−９ セルルックの色と Threshold を変えて、昼と夕方を作ろう: problems/s3/s3-9.md
             - ３−１０ 影を2段階にして、3色で塗り分けよう: problems/s3/s3-10.md
             - ３−１１ 影の境目を少しぼかそう: problems/s3/s3-11.md
+            - ３−１２ Profile を差し替えて、同じ通りを「夕方」と「回想シーン」に見せよう: problems/s3/s3-12.md
+            - ３−１３ ダメージを受けたら、画面のふちを赤くしよう: problems/s3/s3-13.md
+            - ３−１４ Local Volume で「水の中」エリアを作ろう: problems/s3/s3-14.md
+            - ３−１５ Fullscreen Shader Graph で、画面をセピアにしよう: problems/s3/s3-15.md
 
 
 # theme
