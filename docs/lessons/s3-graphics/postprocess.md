@@ -172,7 +172,7 @@ Local の動きは、`PostProcess_Sample` で確かめます。
 | GameObject・設定 | 内容 |
 | --- | --- |
 | `WaveZone_Volume` | **Mode** を Local にした Volume。**Box Collider**（3 × 2 × 2.5）で範囲を決めている。Blend Distance は 1、Priority は 1 |
-| `WaveZone_Volume` の Profile | `PostProcess_Sample_WaveZoneProfile`。自作の Override「Wave」の Amount だけを 0.03 にしている |
+| `WaveZone_Volume` の Profile | `PostProcess_Sample_WaveZoneProfile`。自作の Override「Wave」の Amount だけを 0.01 にしている |
 | Main Camera の **Volume Trigger** | `Character` |
 
 > Local Volume の範囲に入ったかどうかは、ふつうは**カメラの位置**で判定します。
@@ -398,7 +398,7 @@ _waveMaterial.SetFloat(AmountId, wave != null ? wave.amount.value : 0f);
 
 `_stack` は、このスクリプト専用に作った Volume の入れ物です。URP がカメラごとに使う入れ物（`VolumeManager.instance.stack`）は、Play 中に開いている Scene ビューのカメラにも上書きされます。そこで、Volume Trigger の位置で自分専用に混ぜ直してから読んでいます。
 
-`ClampedFloatParameter` の値は、Volume の Blend Distance や Weight に合わせて混ざります。そのため、`Character` が床に近づくと Amount が 0 から 0.03 へ少しずつ増え、波がだんだん強くなります。混ざった値は、Play 中に Main Camera の `WaveVolumeDriver` の「いま混ざっている Wave の Amount」の欄で確かめられます（Volume の Inspector に出ているのは Profile の値なので、Play 中も変わりません）。
+`ClampedFloatParameter` の値は、Volume の Blend Distance や Weight に合わせて混ざります。そのため、`Character` が床に近づくと Amount が 0 から 0.01 へ少しずつ増え、波がだんだん強くなります。混ざった値は、Play 中に Main Camera の `WaveVolumeDriver` の「いま混ざっている Wave の Amount」の欄で確かめられます（Volume の Inspector に出ているのは Profile の値なので、Play 中も変わりません）。
 
 この見本は、画面を描き直す部分に Shader Graph と Full Screen Pass Renderer Feature を使い、C# は値を渡すだけにしています。描き直す処理そのもの（Renderer Feature と Shader）を C# と HLSL で書く方法は、この回では扱いません。
 
